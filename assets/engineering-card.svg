@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="230" viewBox="0 0 840 230" fill="none">
+  <rect width="840" height="230" rx="16" fill="#070B09" stroke="#1F3D29" stroke-width="1.5"/>
+  <rect x="0" y="0" width="840" height="4" rx="2" fill="#A3E635"/>
+  <text x="28" y="38" fill="#A3E635" font-family="Consolas, monospace" font-size="12" font-weight="700" letter-spacing="1.5">SAIMA SHEIKH (@SHEIKHSAIMA1) · ENGINEERING HIGHLIGHTS</text>
+
+  <!-- Card 1 -->
+  <rect x="28" y="56" width="248" height="146" rx="12" fill="#0D1410" stroke="#1F3D29"/>
+  <text x="46" y="84" fill="#A3E635" font-family="Consolas, monospace" font-size="11" font-weight="700">FINTECH &amp; BILLING</text>
+  <text x="46" y="112" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Bill-Guard (SafeDraft)</text>
+  <text x="46" y="138" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">Pre-billing safety gate with HTTP 409</text>
+  <text x="46" y="156" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">capture locks &amp; Stripe Credit Notes.</text>
+  <rect x="46" y="170" width="122" height="20" rx="6" fill="#14261B"/>
+  <text x="56" y="184" fill="#A3E635" font-family="Consolas, monospace" font-size="10.5" font-weight="700">Stripe Track 1</text>
+
+  <!-- Card 2 -->
+  <rect x="296" y="56" width="248" height="146" rx="12" fill="#0D1410" stroke="#1F3D29"/>
+  <text x="314" y="84" fill="#EC4899" font-family="Consolas, monospace" font-size="11" font-weight="700">COMPUTER VISION AR</text>
+  <text x="314" y="112" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">PortalFX Studio</text>
+  <text x="314" y="138" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">Dual-hand MediaPipe 4-corner quad</text>
+  <text x="314" y="156" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">tracking with 7 real-time Canvas filters.</text>
+  <rect x="314" y="170" width="134" height="20" rx="6" fill="#2A1220"/>
+  <text x="324" y="184" fill="#F472B6" font-family="Consolas, monospace" font-size="10.5" font-weight="700">GitHub Pages Live</text>
+
+  <!-- Card 3 -->
+  <rect x="564" y="56" width="248" height="146" rx="12" fill="#0D1410" stroke="#1F3D29"/>
+  <text x="582" y="84" fill="#22C55E" font-family="Consolas, monospace" font-size="11" font-weight="700">SYSTEMS &amp; PRACTICE</text>
+  <text x="582" y="112" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Backend &amp; 30-Day Lab</text>
+  <text x="582" y="138" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">Zero-dependency Node.js SSE APIs,</text>
+  <text x="582" y="156" fill="#9CA3AF" font-family="Segoe UI, Arial, sans-serif" font-size="12">HMAC verification &amp; daily unit tests.</text>
+  <rect x="582" y="170" width="128" height="20" rx="6" fill="#102518"/>
+  <text x="592" y="184" fill="#4ADE80" font-family="Consolas, monospace" font-size="10.5" font-weight="700">Tested &amp; Shipped</text>
+</svg>
