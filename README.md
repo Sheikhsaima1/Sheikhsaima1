@@ -3,6 +3,7 @@
 </div>
 
 <p align="center">
+  <a href="https://sheikhsaima1.github.io/"><img src="https://img.shields.io/badge/Live%20Portfolio-sheikhsaima1.github.io-a3e635?style=for-the-badge&logo=googlechrome&logoColor=050706" alt="Live Portfolio" /></a>
   <img src="https://img.shields.io/badge/Builder-Stripe%20x%20Make%20It%20Count-635BFF?style=for-the-badge&logo=stripe&logoColor=white" alt="Stripe x Make It Count Builder" />
   <img src="https://img.shields.io/badge/Live%20Deployments-Vercel%20%26%20GitHub%20Pages-050706?style=for-the-badge&logo=vercel&logoColor=a3e635" alt="Live Deployments" />
   <img src="https://img.shields.io/badge/Focus-Node.js%20%7C%20Canvas%20AR%20%7C%20APIs-14532d?style=for-the-badge" alt="Focus Areas" />
